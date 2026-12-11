@@ -1,0 +1,19 @@
+pymupdf4llm
+tokenizers>=0.21,<1
+fastapi==0.115.12
+python-multipart
+uvicorn[standard]==0.34.2
+jinja2==3.1.6
+pydantic-settings==2.8.1
+psycopg[binary,pool]==3.2.6 
+httpx==0.28.1
+PyJWT[crypto]>=2.10,<3
+langgraph>=0.2,<2
+pinecone>=5,<9
+falkordb>=1,<2
+
+python-dotenv==1.0.1
+
+# Observability
+langsmith>=0.3,<1
+logfire[fastapi]>=3,<5

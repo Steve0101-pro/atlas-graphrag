@@ -1,0 +1,66 @@
+{
+  "dataset_name": "synthetic-document-retrieval-v1",
+  "cases": [
+    {
+      "query": "How does the fictional Atlas policy require users to secure an account?",
+      "relevance": {
+        "atlas-account-policy": 3,
+        "atlas-access-guide": 2,
+        "irrelevant-device-catalog": 0
+      },
+      "results": [
+        { "document_id": "unrelated-travel-guide" },
+        { "document_id": "atlas-access-guide" },
+        { "document_id": "atlas-account-policy" },
+        { "document_id": "atlas-access-guide" },
+        { "document_id": "irrelevant-device-catalog" }
+      ],
+      "contexts": [
+        {
+          "document_id": "atlas-access-guide",
+          "parent_id": "atlas-access-guide:parent:0",
+          "child_chunk_ids": ["atlas-access-guide:child:0"],
+          "source_spans": [{ "page_number": 2, "start_offset": 0, "end_offset": 24 }],
+          "page_numbers": [2],
+          "heading_path": ["Account security"]
+        }
+      ],
+      "citations": [
+        {
+          "citation_id": "[1]",
+          "document_id": "atlas-access-guide",
+          "parent_id": "atlas-access-guide:parent:0",
+          "child_chunk_ids": ["atlas-access-guide:child:0"],
+          "source_spans": [{ "page_number": 2, "start_offset": 0, "end_offset": 24 }],
+          "page_numbers": [2],
+          "heading_path": ["Account security"]
+        }
+      ]
+    },
+    {
+      "query": "What is the fictional Meridian process for reporting a lost device?",
+      "relevance": {
+        "meridian-device-response": 3,
+        "meridian-incident-handbook": 2,
+        "meridian-inventory": 0
+      },
+      "results": [
+        { "document_id": "meridian-inventory" },
+        { "document_id": "meridian-device-response" },
+        { "document_id": "unrelated-travel-guide" },
+        { "document_id": "meridian-incident-handbook" }
+      ]
+    },
+    {
+      "query": "Which fictional document explains the Northstar backup schedule?",
+      "relevance": {
+        "northstar-backup-standard": 3,
+        "northstar-operations-guide": 2
+      },
+      "results": [
+        { "document_id": "unrelated-travel-guide" },
+        { "document_id": "unrelated-device-catalog" }
+      ]
+    }
+  ]
+}
